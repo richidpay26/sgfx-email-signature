@@ -150,7 +150,7 @@
 const IMAGE_BASE = "https://richidpay26.github.io/sgfx-email-signature/images/";
 
 const BRAND = {
-  navy: "#061B3F", teal: "#294ED8", text: "#1F2937", muted: "#6B7280", rule: "#D2D2D7",
+  navy: "#061B3F", teal: "#294ED8", divider: "#000000", text: "#1F2937", muted: "#6B7280", rule: "#D2D2D7",
   font: "'Poppins','Segoe UI',Helvetica,Arial,sans-serif",
   site: "https://www.sgfx.com", siteLabel: "sgfx.com",
   socials: [
@@ -189,15 +189,15 @@ function buildSignature({ name, title, email, phone }) {
     <td valign="top" width="110" style="width:96px;padding:0 14px 0 0;vertical-align:top;">
       <a href="${BRAND.site}" target="_blank"><img src="${img("sgfx-logo.png")}" width="96" height="96" alt="SGFX" style="display:block;width:96px;height:96px;border:0;"></a>
     </td>
-    <td valign="top" style="padding:0 0 0 18px;border-left:2px solid ${BRAND.teal};vertical-align:top;">
+    <td valign="top" style="padding:0 0 0 18px;border-left:2px solid ${BRAND.divider};vertical-align:top;">
       <table cellpadding="0" cellspacing="0" border="0" role="presentation">
         <tr><td style="${F}font-size:18px;line-height:24px;font-weight:700;color:${BRAND.navy};">${esc(name)}</td></tr>
         <tr><td style="${F}font-size:13px;line-height:18px;color:${BRAND.muted};padding:0 0 6px 0;">${esc(title)}</td></tr>
-        <tr><td style="${F}font-size:13px;line-height:18px;font-weight:700;color:${BRAND.navy};padding:0 0 10px 0;">SGFX <span style="color:${BRAND.teal};">|</span> Spectra Global</td></tr>
+        <tr><td style="${F}font-size:13px;line-height:18px;font-weight:700;color:${BRAND.navy};padding:0 0 10px 0;">SGFX <span style="color:${BRAND.divider};">|</span> Spectra Global</td></tr>
         ${contactRow("icon-mail.png", email, "mailto:" + email)}
         ${phoneRow}
         ${contactRow("icon-globe.png", BRAND.siteLabel, BRAND.site)}
-        <tr><td style="${F}font-size:13px;line-height:18px;font-weight:700;color:${BRAND.teal};padding:6px 0 2px 0;">Trade Smarter, Trade SGFX</td></tr>
+        <tr><td style="${F}font-size:13px;line-height:18px;font-weight:700;color:${BRAND.teal};padding:6px 0 2px 0;">Trade Smarter. Trade SGFX</td></tr>
         <tr><td style="${F}font-size:12px;line-height:18px;color:${BRAND.text};padding:0 0 10px 0;">Forex | Commodities | Indices | Stocks | Crypto</td></tr>
         <tr><td><table cellpadding="0" cellspacing="0" border="0" role="presentation"><tr>${socials}</tr></table></td></tr>
       </table>
